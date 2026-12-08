@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Saketh</h1>
-<h3 align="center">A Working professional </h3>
+<h3 align="center">Software Engineer/Backend </h3>
 
-- 🌱 I’m currently learning **MERN full stack**
 
-- 💬 Ask me about **AI, ML, DP**
+- 🥷Ask me about **Core Java, Spring Boot, DSA, System Design, AI, ML, DP**
 
 - 📫 How to reach me **saketh2513@gmail.com**
 
